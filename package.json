@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-preset-hotswitch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Hot-switch the calling DSH session's agent preset after its first turn through the agentPresets.recompose service (experimental: bypasses the blank-session-only rule); the recorded selection survives a restart.",
@@ -27,7 +27,7 @@
   "license": "MIT",
   "engines": {
     "node": ">=22",
-    "dsh": "^0.2.1-rc.3"
+    "dsh": ">=0.2.2-rc.1"
   },
   "scripts": {
     "test": "node --test tests/hotswitch.test.mjs"
