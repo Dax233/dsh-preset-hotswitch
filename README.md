@@ -105,3 +105,9 @@ list 失败、记录失败，以及 `render` 输出。
 ## License
 
 MIT
+
+## 兼容性
+
+- DSH `0.2.2-rc.1` 及之后（`engines.dsh: >=0.2.2-rc.1`），**已在 0.3.0-rc.1 实测**：
+  `agentPresets.recompose` 与 `agentPresets.mount/composeFrom` 仍在；`switch_session_preset`
+  能读到当前绑定（`current` + `presets` 列表）并完成热切换，记录的选择跨重启保留。
